@@ -24,6 +24,8 @@ Defined as CSS custom properties in the `:root` block at the top of each page. T
 |---|---|---|
 | `--brand` | `#0ca678` | LOCKED. Emerald, the brand colour |
 | `--mark` | `#bdeeda` | LOCKED. Highlight wash, derived from emerald |
+| `--brand-ink` / `--brand-wash` | `#0b7d5c` / `#eafaf3` | Text and fill for success states and filled buttons |
+| `--miss` | `#b91c1c` | A call that missed its goal, in red |
 | `--page` | `#f7f8fa` | Page background |
 | `--card` | `#fff` | Card and panel surfaces |
 | `--line` / `--line-soft` | `#e5e7eb` / `#f1f3f5` | Borders, dividers |
@@ -37,14 +39,13 @@ Defined as CSS custom properties in the `:root` block at the top of each page. T
 
 ## Page structure (top to bottom)
 
-1. **Nav**: logo, GitHub mark, Get started CTA. Sticky.
-2. **Hero**: eyebrow, H1, subhead, single Get started button, 5-beat montage with clickable stop chips
-3. **Every session, explained**: the explained-session panel
-4. **How capture works**: config chips for SDK / Gateway / Proxy, each with a code pane and a diagram pane
-5. **You control what's captured. You can audit the rest.**: the enterprise pillars
-6. **Questions, answered**: FAQ
-7. **See your first session today**: closing CTA
-8. **Footer**: copyright, privacy, terms
+1. **Nav**: logo, Docs, Blog, GitHub mark, Sign in, Get started. Sticky.
+2. **Hero**: H1, subhead, Get started plus the outlined "Book a demo" button, then the 5-step demo with clickable chips. Each chip shows its whole screen at once, then its caption. The steps follow the deck's loop with one example, the missing owner field: their agent (a chat window), what went wrong (the same logs without and with Baton), what to fix (the Issues list), your agent fixes it (the same chat window), fixed. Green appears only on Fixed. Step names never say "Autopilot"
+3. **How Baton works**: the deck's four-step loop (your customer's agent, Baton sensor, Baton Console, Baton MCP). No customer quotes on the site
+4. **Five lines to start. You decide what leaves your server.**: setup and data control, linking to the docs
+5. **Questions, answered**: FAQ
+6. **See your first issue today**: closing CTA
+7. **Footer**: copyright, privacy, terms
 
 ---
 
