@@ -9,7 +9,6 @@ Static site, no build system, no npm, no framework. Each page is one self-contai
 - **`privacy.html`** / **`terms.html`** / **`cookies.html`**: legal pages
 - **`404.html`**: redirects to `/`
 - **`baton-icon.svg`**: favicon, emerald rounded square with diagonal baton
-- **`support-teams.html`**: the old support-GTM page. Nothing links to it, still served if you know the URL
 - **`CNAME`**: GitHub Pages domain config, do not touch
 
 Hosted on GitHub Pages via `good-timing/website`, branch `master`. Push to `master` = live in ~60 seconds.
